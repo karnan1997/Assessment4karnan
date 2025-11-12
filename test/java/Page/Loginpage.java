@@ -8,9 +8,9 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 public class Loginpage {
 	    WebDriver driver;
 	    WebDriver wait;
+   public Loginpage(WebDriver driver) {
+	   this.driver=driver;
 
-	    public Loginpage(WebDriver driver) {
-	        this.driver=driver;
 	    }
 	    public void clckbuttonlogin() {
 	  
@@ -36,7 +36,7 @@ public class Loginpage {
 	    }
 
 	    public void clkBtn() {
-	        WebElement lgn=driver.findElement(By.xpath("//button[@type 'button' and text()=login]"));
+	        WebElement lgn=driver.findElement(By.xpath("//*[@id=\"logInModal\"]/div/div/div[3]/button[2]"));
 	        lgn.click();
 	    }
 }
